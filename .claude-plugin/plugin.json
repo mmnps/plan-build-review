@@ -1,0 +1,5 @@
+{
+  "name": "plan-build-review",
+  "description": "Runs programming tasks through three separate subagents: planner, builder and reviewer.",
+  "version": "1.0.0"
+}

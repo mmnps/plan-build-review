@@ -1,0 +1,12 @@
+{
+  "name": "plan-build-review",
+  "description": "Plan, build and review programming tasks with separate subagents.",
+  "owner": { "name": "mmnps" },
+  "plugins": [
+    {
+      "name": "plan-build-review",
+      "source": "./",
+      "description": "Runs programming tasks through three separate subagents: planner, builder and reviewer."
+    }
+  ]
+}
