@@ -14,8 +14,11 @@ Run these two commands in a terminal, then start a new Claude Code session:
 claude plugin marketplace add mmnps/plan-build-review
 claude plugin install plan-build-review@plan-build-review
 ```
+Or ask Claude to install it for you:
+```
+Install this plugin: https://github.com/mmnps/plan-build-review/
+```
 
-If `claude` is not installed in the terminal (for example, only the desktop app is), paste the link to this repository into a Claude Code session and ask Claude to install it. Claude can run the same commands with the program at the path in the `CLAUDE_CODE_EXECPATH` environment variable.
 
 ## Use
 
