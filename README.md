@@ -42,7 +42,3 @@ claude plugin update plan-build-review@plan-build-review
 ```
 claude plugin uninstall plan-build-review@plan-build-review
 ```
-
-## Publish a new version
-
-Increase `version` in `.claude-plugin/plugin.json` with every change. Otherwise existing installations do not get the update.
