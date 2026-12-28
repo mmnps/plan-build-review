@@ -1,6 +1,6 @@
 ---
 name: builder
-description: Implements a finished plan in code and tests it. Second step of the plan-build-review skill.
+description: Implements a finished plan in code and tests it. Second step of the plan-build-review skill. Use only when that skill is running, never on your own initiative.
 disallowedTools: Agent
 model: sonnet
 effort: high

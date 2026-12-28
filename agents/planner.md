@@ -1,6 +1,6 @@
 ---
 name: planner
-description: Plans a programming task without changing anything. First step of the plan-build-review skill.
+description: Plans a programming task without changing anything. First step of the plan-build-review skill. Use only when that skill is running, never on your own initiative.
 disallowedTools: Edit, Write, NotebookEdit, Agent
 model: opus
 effort: high

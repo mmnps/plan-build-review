@@ -1,6 +1,6 @@
 ---
 name: reviewer
-description: Independently checks finished changes against the task and the plan without changing anything. Third step of the plan-build-review skill.
+description: Independently checks finished changes against the task and the plan without changing anything. Third step of the plan-build-review skill. Use only when that skill is running, never on your own initiative.
 disallowedTools: Edit, Write, NotebookEdit, Agent
 model: opus
 effort: high

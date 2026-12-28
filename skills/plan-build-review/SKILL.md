@@ -1,6 +1,7 @@
 ---
 name: plan-build-review
-description: Runs programming tasks through three separate subagents (planner, builder, reviewer) and automatically picks the right model for each. Use for building a feature, fixing a bug with an unclear cause, refactoring, implementing a build phase, or any change that touches several files or adds new logic, even if the user does not mention the skill. Always use when a change affects money or date calculations, stored data or security, however small. Not for trivial changes in one clear spot (text, color, renaming) and not for pure questions where no file is changed.
+description: Runs a programming task through three separate subagents (planner, builder, reviewer) and automatically picks the right model for each. Started only by the user.
+disable-model-invocation: true
 ---
 
 # Plan, Build, Review
@@ -11,12 +12,6 @@ You lead the work but do not carry it out yourself. Three subagents with a fresh
 **Not your job:** changing project files, not even "just one quick line". Leave lengthy code research to the planner. A quick look to word an assignment clearly is fine.
 
 If you are a subagent yourself, this skill does not apply to you: do your assignment directly.
-
-## When to skip the agents
-
-Do the task directly, without subagents, if it is a trivial change in one clear spot (text, color, renaming) or the user asks for it to be done directly. Then the rest of this skill does not apply.
-
-Otherwise always run the agents if the user called this skill explicitly, or if the change affects money or date calculations, stored data or security, however small it is. If a task done directly turns out to be bigger than expected, switch to the agents. An explicit request to work without agents always wins.
 
 ## 1. Choose the model
 

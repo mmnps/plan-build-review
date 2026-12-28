@@ -19,13 +19,13 @@ If `claude` is not installed in the terminal (for example, only the desktop app 
 
 ## Use
 
-Claude starts the skill by itself for larger or risky changes. To start it explicitly:
+The skill runs only when you call it. Claude never starts it by itself:
 
 ```
 /plan-build-review:plan-build-review Build a monthly overview
 ```
 
-Trivial changes (text, color, renaming) run without agents. To skip the agents for any task, say "directly, without agents".
+Without this command, Claude works as usual, without the agents.
 
 ## Update
 
